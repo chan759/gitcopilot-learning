@@ -142,3 +142,61 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #eee;
+}
+
+.participants strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 14px;
+}
+
+.participants-list {
+  list-style: none;
+  margin-left: 0;
+  color: #444;
+  font-size: 14px;
+  max-height: 6rem;
+  overflow: auto;
+  padding-right: 6px;
+}
+
+.participant-item {
+  margin-bottom: 6px;
+  word-break: break-word;
+}
+
+.participant-email {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.delete-btn {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.delete-btn:hover {
+  background-color: rgba(198,40,40,0.08);
+}
+
+.participant-item.empty {
+  font-style: italic;
+  color: #888;
+  list-style-type: none;
+  margin-left: 0;
+}
