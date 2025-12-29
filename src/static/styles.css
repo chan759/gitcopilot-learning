@@ -157,8 +157,8 @@ footer {
 }
 
 .participants-list {
-  list-style: disc;
-  margin-left: 20px;
+  list-style: none;
+  margin-left: 0;
   color: #444;
   font-size: 14px;
   max-height: 6rem;
@@ -169,6 +169,29 @@ footer {
 .participant-item {
   margin-bottom: 6px;
   word-break: break-word;
+}
+
+.participant-email {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.delete-btn {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.delete-btn:hover {
+  background-color: rgba(198,40,40,0.08);
 }
 
 .participant-item.empty {
